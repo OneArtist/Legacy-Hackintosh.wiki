@@ -11,6 +11,8 @@
 <p>من در این پروژه هدف&zwnj;گذاری خود را روی نسخه&zwnj;ی Mac OS X Mavericks 10.9 قرار دادم و تمامی تنظیمات اعمال شده روی آن بر اساس این نسخه می&zwnj;باشند.</p>
 <p>هر چند که شما می&zwnj;تواند با استفاده از همی نتنظیمات، نسخه&zwnj;های Mac OS X Yosemite 10.10 و Mac OS X El Capitan 10.11 را نصب کنید.</p>
 <p>&nbsp;</p>
+<p align="center"><img src="https://github.com/OneArtist/Legacy-Hackintosh/blob/main/E1bUT56WEAAwuO8.jpeg?raw=true" alt="محیط مکینتاش ماوریکس نسخه&zwnj;ی ۱۰.۹.۵" width="762" height="428" /></p>
+<p>&nbsp;</p>
 <h2>نسخه&zwnj;های جدیدتر چگونه نصب خواهند شد؟</h2>
 <p>برای نصب نسخه&zwnj;های جدیدتر از Mac OS X El Capitan 10.11 باید تغییراتی در فایل&zwnj;های تنظیمات اعمال شود، زیاد نسخه&zwnj;های جدیدتر ینعی نسخه&zwnj;ی macOS Sierra 10.12 و بالاتر با پردازنده&zwnj;ی مرجع این هکینتاش سازگاری رسمی ندارند.</p>
 <p>&nbsp;</p>
