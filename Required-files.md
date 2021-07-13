@@ -8,7 +8,7 @@
 <p>این بوت&zwnj;لودر می&zwnj;تواند نسخه&zwnj;های Mac OS X Yosemite 10.10 و Mac OS X El Capitan 10.11 را نیز به راحتی Boot کند.</p>
 <p><span style="color: #ff0000;"><strong>نکته : برای نسخه&zwnj;های macOS Seirra 10.12 و macOS HighSierra 10.13 باید تغییرات فنی در BootLoader اعمال شود تا بتوان این دو نسخه را با Clover Bootloader 4988 اجرا کرد.</strong></span></p>
 <p>&nbsp;</p>
-<p>دانلود Clover Bootloader نسخه&zwnj;ی 4988 : کلیک کنید.</p>
+<p><strong>دانلود Clover Bootloader نسخه&zwnj;ی 4988 : <a href="https://github.com/OneArtist/Legacy-Hackintosh/raw/main/Clover-4988/EFI.zip"><em>کلیک کنید</em></a></strong></p>
 <p>&nbsp;</p>
 <h2>EFI Drivers</h2>
 <p>برای اینکه بتوان از بوت&zwnj;لودر به خوبی استفاده کرد بسته به مشخصات سخت&zwnj;افزار باید از یک سری درایورهای EFI استفاده کرد تا برخی قابلیت&zwnj;ها به بوت&zwnj;لودر افزوده شود.</p>
