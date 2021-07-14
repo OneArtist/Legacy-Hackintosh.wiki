@@ -56,7 +56,7 @@
 <p>&nbsp;</p>
 <h1>افزودن درایورها و Kextهای مورد نیاز</h1>
 <h3>کپی درایورها</h3>
-<p>تمامی درایورهایی که دانلود کرده&zwnj;اید را از حالت فشرده خارج کنید و در مسیر زیر کپی کنید :</p>
+<p>تمامی درایورهایی که دانلود کرده&zwnj;اید را از حالت فشرده خارج کنید و در مسیرهای زیر کپی کنید :</p>
 <p dir="ltr">/EFI/Drivers/UEFI</p>
 <p dir="ltr">/EFI/Drivers/BIOS</p>
 <p align="center"><img src="https://raw.githubusercontent.com/OneArtist/Legacy-Hackintosh/main/Images/Image_010.png" width="650" height="355" /></p>
