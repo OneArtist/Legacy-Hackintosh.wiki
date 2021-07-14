@@ -52,7 +52,7 @@
 <p>سپس بررسی کردم و دیدم مشخصات ساختگی وجود خارجی ندارد و می&zwnj;توانم از آن برای کامپیوترم استفاده کنم. این کار برای جلوگیری از بن شدن Apple ID الزامی است.</p>
 <p align="center"><img src="https://raw.githubusercontent.com/OneArtist/Legacy-Hackintosh/main/Images/Image_008.png" /></p>
 <p>&nbsp;</p>
-<p><strong>تنظیم کردن MLB بخش قبل&nbsp;:</strong> حال ب صورت موقت فایل کانفیگ را ذخیره کنید و یک بار بسته و دوباره باز کنید و به بخش Rt Varibales رفته و از لیست پایین کد جلوی MLB را در کادر مشخص شده وارد کنید.</p>
+<p><strong>تنظیم کردن MLB بخش قبل&nbsp;:</strong> حال به صورت موقت فایل کانفیگ را ذخیره کنید و یک بار بسته و دوباره باز کنید و به بخش Rt Varibales رفته و از لیست پایین کد جلوی MLB را در کادر مشخص شده وارد کنید.</p>
 <p>&nbsp;</p>
 <h3>بخش System Parameters</h3>
 <p>در این بخش گزینه&zwnj;ی Inject Kext را روی Yes قرار دهید.</p>
