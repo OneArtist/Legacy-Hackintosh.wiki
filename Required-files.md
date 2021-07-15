@@ -7,7 +7,7 @@
 <h2>Bootloader</h2>
 <p>در این پروژه از Clover Bootloadr نسخه&zwnj;ی 4988 برای پشتیبانی از Mac OS X نسخه&zwnj;های 10.7 تا 10.11 و از آخرین نسخه&zwnj;ی منتشر شده از Clover در زمان نوشتن مستندات برای راه اندازی سیستم&zwnj;عامل macOS، نسخه&zwnj;های 10.12 تا 10.14 استفاده شده است.</p>
 <p>بوت&zwnj;لودر نسخه&zwnj;ی 4988 می&zwnj;تواند نسخه&zwnj;های Mac OS X Yosemite 10.10 و Mac OS X El Capitan 10.11 را نیز به راحتی Boot کند.</p>
-<p><em><strong>نکته : برای نسخه&zwnj;های macOS Seirra 10.12 و macOS HighSierra 10.13 باید از Clover Bootloader 5138 که در بخش مربوط به خود قرار دارد استفاده کنید.</strong></em></p>
+<p><em><strong>نکته : برای نسخه&zwnj;های macOS Seirra 10.12 و macOS Mojave 10.14 باید از Clover Bootloader 5138 که در بخش مربوط به خود قرار دارد استفاده کنید.</strong></em></p>
 <p><em><strong>بوت&zwnj;لودر ۴۹۸۸ با تنظیمات فعلی قادر به بوت سیستم&zwnj;عامل&zwnj;های بالاتر از ۱۰.۱۱ نیست.</strong></em></p>
 <p>&nbsp;</p>
 <p><strong>دانلود Clover Bootloader نسخه&zwnj;ی 4988 : <a href="https://github.com/OneArtist/Legacy-Hackintosh/raw/main/Clover-4988/EFI.zip"><em>کلیک کنید</em></a></strong></p>
