@@ -7,7 +7,6 @@
 <p><em>دانلود فایل آماده&zwnj;ی بوت&zwnj;لودر : <a href="https://github.com/OneArtist/Legacy-Hackintosh/raw/main/Clover-4988/Clover_With_Configs/EFI.zip">کلیک کنید!</a></em></p>
 <p>&nbsp;</p>
 <p>در این مرحله نیاز دارید تا با استفاده از یک کامپیوتر مک یا یک کامپیوتر مجازی که سیستم&zwnj;عامل Mac OS X نسخه&zwnj;ی ۱۰.۱۱ یا بالاتر را اجرا می&zwnj;کند&nbsp;اقدام به نصب و اجرای نرم&zwnj;افزار&nbsp;Clover configurator دارید.</p>
-<p>پیشنهاد می&zwnj;کنم که از نسخه&zwnj;ای که در همین پروژه برای دانلود قرار گرفته استفاده کنید زیاد کاملترین سازگاری را با نسخه&zwnj;ی Clover 4988 دارد و نسخه&zwnj;های جدیدتر با توجه به اینکه پارامترهای متفاوتی دارند ممکن است باعث بروز اختلال در عملکرد این نسخه شوند.</p>
 <p>&nbsp;</p>
 <h2>فایل Config.Plist</h2>
 <p>کلیه&zwnj;ی تنظیمات مربوط به بوت&zwnj;لودر در این فایل قرار دارند. برای همین بعد از دانلود Clover ابتدا فایل Config.Plist را از <a href="https://github.com/OneArtist/Legacy-Hackintosh/raw/main/Clover-4988/config.plist"><em><strong>اینجا دانلود</strong></em></a> و در مسیر زیر قرار دهید :</p>
